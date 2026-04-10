@@ -1,0 +1,18 @@
+{
+  "dataset_size": 156,
+  "train_size": 120,
+  "test_size": 36,
+  "num_classes": 7,
+  "final_train_loss": 0.0009845354477874934,
+  "final_train_acc": 1.0,
+  "test_acc": 0.8055555820465088,
+  "per_class_test_acc": {
+    "assignment_deadline": 0.800000011920929,
+    "contact_support": 0.800000011920929,
+    "course_info": 1.0,
+    "goodbye": 0.6000000238418579,
+    "greeting": 0.6666666865348816,
+    "schedule": 0.800000011920929,
+    "thanks": 1.0
+  }
+}

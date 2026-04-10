@@ -1,0 +1,226 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey there",
+        "Good morning",
+        "Good evening",
+        "How are you",
+        "What's up",
+        "Hey bot",
+        "Hi assistant",
+        "Hello assistant",
+        "Hey",
+        "Yo",
+        "Good afternoon",
+        "Nice to meet you",
+        "Can you help me",
+        "Are you there",
+        "Hey, can we chat",
+        "Greetings",
+        "Hi AI",
+        "Hello there",
+        "Hey AI assistant",
+        "Morning",
+        "Evening",
+        "Hi buddy",
+        "Hello friend",
+        "Hey, I need help"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there, what can I do for you?",
+        "Hey! Ask me about courses, schedule, or contact info."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Talk to you soon",
+        "Catch you later",
+        "I need to go",
+        "See ya",
+        "Bye bye",
+        "I am done for now",
+        "That is all",
+        "Have a good day",
+        "See you next time",
+        "Talk later",
+        "I will come back later",
+        "Thanks, goodbye",
+        "End chat",
+        "Quit",
+        "Exit",
+        "Good night",
+        "I have to leave now",
+        "Catch you next class",
+        "Take care, bye",
+        "Signing off"
+      ],
+      "responses": [
+        "Goodbye! Have a great day.",
+        "See you soon!",
+        "Take care!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That helps",
+        "Much appreciated",
+        "Great, thanks",
+        "Thanks a lot",
+        "Thank you so much",
+        "Really helpful",
+        "Appreciate it",
+        "Thanks for your help",
+        "Perfect, thanks",
+        "Awesome, thank you",
+        "Got it, thanks",
+        "Super helpful",
+        "You helped me a lot",
+        "Many thanks",
+        "Thanks buddy",
+        "Big thanks",
+        "Cheers",
+        "Thank you assistant"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help.",
+        "Anytime."
+      ]
+    },
+    {
+      "tag": "course_info",
+      "patterns": [
+        "Tell me about the AI course",
+        "What will I learn in this class",
+        "Course topics",
+        "What does the program include",
+        "Explain the syllabus",
+        "What is covered in NLP",
+        "What are the course modules",
+        "Can you describe the curriculum",
+        "What subjects are taught",
+        "What is this class about",
+        "Give me course details",
+        "What do we study in this course",
+        "What are the learning outcomes",
+        "Does the course cover deep learning",
+        "Will we learn machine learning",
+        "Do we study computer vision",
+        "Do we cover transformers",
+        "What does week one include",
+        "What are the main topics",
+        "Is NLP included in the syllabus",
+        "Course content overview",
+        "Can you summarize the syllabus",
+        "What can I expect from this course"
+      ],
+      "responses": [
+        "The course covers machine learning basics, NLP, computer vision, and model deployment.",
+        "You will learn preprocessing, model training, and evaluation across multiple AI tasks."
+      ]
+    },
+    {
+      "tag": "schedule",
+      "patterns": [
+        "When is the class",
+        "Class schedule",
+        "What time does lecture start",
+        "When are office hours",
+        "Can you share timing details",
+        "What days do we meet",
+        "When is the next lecture",
+        "What is the timetable",
+        "What time is class today",
+        "Do we have class this week",
+        "When is the session",
+        "What time are office hours",
+        "Please share class timings",
+        "When does class end",
+        "How long is each lecture",
+        "What is the weekly schedule",
+        "When do we meet next",
+        "Tell me the lecture days",
+        "What is the class timing",
+        "Is there a class tomorrow",
+        "Schedule for this course",
+        "When is the lab session"
+      ],
+      "responses": [
+        "Classes are held Sunday and Tuesday at 6 PM, with office hours on Wednesday at 5 PM.",
+        "Lecture sessions run twice a week. Check the LMS calendar for the latest updates."
+      ]
+    },
+    {
+      "tag": "assignment_deadline",
+      "patterns": [
+        "When is the assignment due",
+        "Deadline for final project",
+        "Submission date",
+        "When should I submit",
+        "Due date for homework",
+        "What's the deadline",
+        "When is the project due",
+        "Final project due date",
+        "What is the last date to submit",
+        "When do I need to upload my work",
+        "When is homework deadline",
+        "How much time is left for submission",
+        "Can you tell me the due date",
+        "When does submission close",
+        "What day is the deadline",
+        "Assignment closing date",
+        "By when should I turn it in",
+        "Is the deadline this week",
+        "When is report submission due",
+        "Submission deadline please",
+        "When is the cutoff time"
+      ],
+      "responses": [
+        "Please check your LMS announcements for the exact deadline. I can remind you to verify it today.",
+        "The submission deadline is posted on the course platform under Assignments."
+      ]
+    },
+    {
+      "tag": "contact_support",
+      "patterns": [
+        "How can I contact the instructor",
+        "Support email",
+        "Who do I message for help",
+        "I need technical support",
+        "Where can I ask questions",
+        "Contact details",
+        "How do I reach the TA",
+        "Instructor email address",
+        "Whom should I contact",
+        "Need help with LMS access",
+        "Who handles technical issues",
+        "How to contact course staff",
+        "Can I get support contact",
+        "Where to send my question",
+        "How can I ask for help",
+        "Please share instructor contact",
+        "How do I email support",
+        "Who is the teaching assistant",
+        "I have a problem, who can help",
+        "Need to report a technical issue",
+        "How to get course support"
+      ],
+      "responses": [
+        "You can contact the instructor at instructor@example.edu and the TA at ta@example.edu.",
+        "For technical issues, email support@example.edu with screenshots and your student ID."
+      ]
+    }
+  ]
+}
